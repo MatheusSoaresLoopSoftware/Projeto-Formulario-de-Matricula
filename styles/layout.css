@@ -37,6 +37,7 @@ aside {
         max-width: 31rem;
 
         &>img {
+            
           height: auto;
           margin-top: 2rem;  
         }
