@@ -27,14 +27,14 @@ textarea:focus {
     border: .125rem solid var(--stroke-highlight);
 }
 
-input [type="date"]{
+input [type="date"] {
     position: relative;
 
-    &::-webkit-calendar-picker-indicator{
+    &::-webkit-calendar-picker-indicator {
         opacity: 0;
     }
 
-    &::before{
+    &::before {
         content: "";
         position: absolute;
         background: url(../../assets/icons/calendar-03.svg) center/contain;
@@ -47,6 +47,10 @@ input [type="date"]{
     }
 }
 
-select{
+select {
     background: url(../../assets/icons/arrow-down-01.svg) no-repeat calc(100% - 1rem);
+}
+
+.address .flex {
+    gap: 1.25rem;
 }
